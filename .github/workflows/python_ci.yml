@@ -1,15 +1,14 @@
 name: Python CI Pipeline
-on:
-  push:
-jobs:
-  python pipeline:
+on: push
+jobs: 
+  python-pipeline:
     runs-on: ubuntu-22.04
-    steps:
-    - name: checkout code
+    steps: 
+    - name: Checkout code
       uses: actions/checkout@v4
-    - name: Setup Python
+    - name: Set up Python
       uses: actions/setup-python@v7.1.0
-      with:
+      with: 
         python-version: "3.12"
     - name: Run tests
       run: python -m unittest discover -s test.*.py -v
