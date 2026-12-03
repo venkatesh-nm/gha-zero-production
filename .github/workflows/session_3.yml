@@ -32,7 +32,7 @@ jobs:
         env:
           APP_TOKEN: ${{ secrets.DEMO_API_TOKEN }}
         run: |
-          if [ -n "$API_TOKEN" ]; then
+          if [ -n "$APP_TOKEN" ]; then
             echo " API token is configured"
           else
             echo "API token is not configured"
